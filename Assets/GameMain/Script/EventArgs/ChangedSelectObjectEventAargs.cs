@@ -8,13 +8,13 @@ using UnityEngine;
 public class ChangedSelectObjectEventAargs
 {
    //当前事件参数类对应的事件ID
-   private static string Eventid = typeof(ChangedSelectObjectEventAargs).GetHashCode().ToString();
+   public  static string EventId = typeof(ChangedSelectObjectEventAargs).GetHashCode().ToString();
 
    //新的选中对象的标识
-   public EcanSelectObjectFlag NewSelectObjectFlag {get;private set;}
+   public ECanSelectObjectFlag NewSelectObjectFlag {get;private set;}
 
    //创建ChangeSelectObjectEventAargs事件参数的方法
-   public static ChangedSelectObjectEventAargs Create(EcanSelectObjectFlag NewSelectObjectFlag)
+   public static ChangedSelectObjectEventAargs Create(ECanSelectObjectFlag NewSelectObjectFlag)
     {
         var e = new ChangedSelectObjectEventAargs();
 

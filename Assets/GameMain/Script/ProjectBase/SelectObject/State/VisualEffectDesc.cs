@@ -10,6 +10,6 @@ using UnityEngine;
 [Serializable]
 public class VisualEffectDesc
 {
-    public EcanSelectObject Flag;
-    public EVsisualEffectFootTarfficState footTarfficState;
+    public ECanSelectObjectFlag Flag;
+    public EVisualEffectFootTrafficState footTarfficState;
 }

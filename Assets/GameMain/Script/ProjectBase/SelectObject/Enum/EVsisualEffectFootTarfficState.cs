@@ -6,7 +6,7 @@ using UnityEngine;
 /// <summary>
 /// 表示人流量情况
 /// </summary>
-public enum EVsisualEffectFootTarfficState
+public enum EVisualEffectFootTrafficState
 {
     normal,
     crowded,
